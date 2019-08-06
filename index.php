@@ -183,7 +183,7 @@ function error_msg(){
             </form>
             
             <div class="copy"><a href="download.php"><font color="yellow">登陆器下载>>></font></a></div>
-
+			<div class="copy"><a href="pass.php"><font color="yellow">修改密码</font></a></div>
         </td>
     </tr>
 </table>
